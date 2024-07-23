@@ -8,7 +8,7 @@ require_can_be_split_review = true
 
 extra_instructions = ""
 
-testing_framework = "" # specify the testing framework you want to use
+testing_framework = "Unittest" # specify the testing framework you want to use
 
 num_tests=3            # number of tests to generate. max 5.
 
